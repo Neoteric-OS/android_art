@@ -22,6 +22,8 @@ from match.line import match_lines
 import io
 import unittest
 
+import utils.transport
+import utils.session
 CheckerException = SystemExit
 
 

@@ -4,3 +4,5 @@ JIT_ART
 **/*.iml
 **/*.pyc
 **/*.swn
+config.bat
+node_modules
